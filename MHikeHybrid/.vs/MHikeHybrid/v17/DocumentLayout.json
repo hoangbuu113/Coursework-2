@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|c:\\users\\admin\\downloads\\mhikehybrid\\mhikehybrid\\mhikehybrid\\data\\hikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|solutionrelative:mhikehybrid\\data\\hikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|c:\\users\\admin\\downloads\\mhikehybrid\\mhikehybrid\\mhikehybrid\\hikedetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|solutionrelative:mhikehybrid\\hikedetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|c:\\users\\admin\\downloads\\mhikehybrid\\mhikehybrid\\mhikehybrid\\hikedetailpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|solutionrelative:mhikehybrid\\hikedetailpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|c:\\users\\admin\\downloads\\mhikehybrid\\mhikehybrid\\mhikehybrid\\models\\hike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|solutionrelative:mhikehybrid\\models\\hike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|c:\\users\\admin\\downloads\\mhikehybrid\\mhikehybrid\\mhikehybrid\\hikelistpage.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{919356C7-5810-4C40-A9E7-84447B68917E}|MHikeHybrid\\MHikeHybrid.csproj|solutionrelative:mhikehybrid\\hikelistpage.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HikeDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\HikeDetailPage.xaml",
+              "RelativeDocumentMoniker": "MHikeHybrid\\HikeDetailPage.xaml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\HikeDetailPage.xaml",
+              "RelativeToolTip": "MHikeHybrid\\HikeDetailPage.xaml",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-28T19:40:44.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hike.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\Models\\Hike.cs",
+              "RelativeDocumentMoniker": "MHikeHybrid\\Models\\Hike.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\Models\\Hike.cs",
+              "RelativeToolTip": "MHikeHybrid\\Models\\Hike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T19:48:45.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HikeDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\HikeDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "MHikeHybrid\\HikeDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\HikeDetailPage.xaml.cs",
+              "RelativeToolTip": "MHikeHybrid\\HikeDetailPage.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAqwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:55:30.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HikeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\Data\\HikeRepository.cs",
+              "RelativeDocumentMoniker": "MHikeHybrid\\Data\\HikeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\Data\\HikeRepository.cs",
+              "RelativeToolTip": "MHikeHybrid\\Data\\HikeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:55:28.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HikeListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\HikeListPage.xaml",
+              "RelativeDocumentMoniker": "MHikeHybrid\\HikeListPage.xaml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\MHikeHybrid\\MHikeHybrid\\MHikeHybrid\\HikeListPage.xaml",
+              "RelativeToolTip": "MHikeHybrid\\HikeListPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T11:26:16.974Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

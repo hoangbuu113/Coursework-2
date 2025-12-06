@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Nền trắng của dialog -->
+    <solid android:color="@android:color/white" />
+
+    <!-- Bo góc -->
+    <corners android:radius="22dp" />
+
+    <!-- Padding bên trong để text, nút không dính sát mép -->
+    <padding
+        android:left="24dp"
+        android:top="24dp"
+        android:right="24dp"
+        android:bottom="24dp" />
+
+</shape>
